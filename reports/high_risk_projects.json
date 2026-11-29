@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28",
-  "count": 3309,
+  "generated_at": "2026-11-29",
+  "count": 3316,
   "projects": [
     {
       "country": "UK",
@@ -15786,6 +15786,39 @@
       "due_date": "2026-11-27",
       "risk_level": "critical",
       "progress": 62
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-12111",
+      "service_name": "Local Council Services 12",
+      "owner": "K. Fischer",
+      "status": "delayed",
+      "priority": "low",
+      "due_date": "2026-11-28",
+      "risk_level": "critical",
+      "progress": 9
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13953",
+      "service_name": "Border Control System 4",
+      "owner": "S. Dubois",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-11-28",
+      "risk_level": "critical",
+      "progress": 90
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10202",
+      "service_name": "NHS Digital Records 3",
+      "owner": "A. Patel",
+      "status": "at_risk",
+      "priority": "high",
+      "due_date": "2026-11-28",
+      "risk_level": "critical",
+      "progress": 11
     },
     {
       "country": "UK",
@@ -36400,6 +36433,50 @@
       "due_date": "2026-11-27",
       "risk_level": "high",
       "progress": 49
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17721",
+      "service_name": "Sante.fr 22",
+      "owner": "E. Johnson",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-11-28",
+      "risk_level": "high",
+      "progress": 62
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-16055",
+      "service_name": "Cadastre Numérique 6",
+      "owner": "N. Moreau",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-11-28",
+      "risk_level": "high",
+      "progress": 62
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11096",
+      "service_name": "Local Council Services 47",
+      "owner": "N. Moreau",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-11-28",
+      "risk_level": "high",
+      "progress": 24
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-18382",
+      "service_name": "AusweisApp2 33",
+      "owner": "C. Martin",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-11-28",
+      "risk_level": "high",
+      "progress": 9
     }
   ]
 }
