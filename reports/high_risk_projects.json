@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30",
-  "count": 3316,
+  "generated_at": "2026-12-02",
+  "count": 3326,
   "projects": [
     {
       "country": "UK",
@@ -15819,6 +15819,17 @@
       "due_date": "2026-11-28",
       "risk_level": "critical",
       "progress": 11
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19007",
+      "service_name": "Zoll Digital Services 8",
+      "owner": "D. Neumann",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-12-01",
+      "risk_level": "critical",
+      "progress": 45
     },
     {
       "country": "UK",
@@ -36477,6 +36488,105 @@
       "due_date": "2026-11-28",
       "risk_level": "high",
       "progress": 9
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-16754",
+      "service_name": "CAF Social Benefits 5",
+      "owner": "E. Johnson",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-01",
+      "risk_level": "high",
+      "progress": 96
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17062",
+      "service_name": "Ameli Health Portal 13",
+      "owner": "H. Clarke",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-01",
+      "risk_level": "high",
+      "progress": 77
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-15523",
+      "service_name": "MonCompteFormation 24",
+      "owner": "R. Wilson",
+      "status": "delayed",
+      "priority": "medium",
+      "due_date": "2026-12-01",
+      "risk_level": "high",
+      "progress": 53
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19235",
+      "service_name": "BA Portal 36",
+      "owner": "L. Smith",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-12-01",
+      "risk_level": "high",
+      "progress": 80
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11404",
+      "service_name": "GOV.UK Pay 5",
+      "owner": "A. Patel",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-01",
+      "risk_level": "high",
+      "progress": 65
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-12621",
+      "service_name": "Police National Database 22",
+      "owner": "K. Fischer",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-01",
+      "risk_level": "high",
+      "progress": 46
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17762",
+      "service_name": "CAF Social Benefits 13",
+      "owner": "N. Moreau",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-01",
+      "risk_level": "high",
+      "progress": 8
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-20308",
+      "service_name": "Rentenversicherung Portal 9",
+      "owner": "E. Johnson",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-01",
+      "risk_level": "high",
+      "progress": 98
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10070",
+      "service_name": "Border Control System 21",
+      "owner": "P. Laurent",
+      "status": "at_risk",
+      "priority": "high",
+      "due_date": "2026-12-01",
+      "risk_level": "high",
+      "progress": 98
     }
   ]
 }
