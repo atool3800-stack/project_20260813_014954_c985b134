@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02",
-  "count": 3326,
+  "generated_at": "2026-12-03",
+  "count": 3335,
   "projects": [
     {
       "country": "UK",
@@ -15830,6 +15830,28 @@
       "due_date": "2026-12-01",
       "risk_level": "critical",
       "progress": 45
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17240",
+      "service_name": "FranceConnect 41",
+      "owner": "P. Laurent",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-02",
+      "risk_level": "critical",
+      "progress": 87
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-16230",
+      "service_name": "ANTS Driving Licence 31",
+      "owner": "V. Rousseau",
+      "status": "on_track",
+      "priority": "low",
+      "due_date": "2026-12-02",
+      "risk_level": "critical",
+      "progress": 77
     },
     {
       "country": "UK",
@@ -36587,6 +36609,83 @@
       "due_date": "2026-12-01",
       "risk_level": "high",
       "progress": 98
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-12402",
+      "service_name": "HMRC Tax Digital 3",
+      "owner": "M. Weber",
+      "status": "delayed",
+      "priority": "medium",
+      "due_date": "2026-12-02",
+      "risk_level": "high",
+      "progress": 80
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10148",
+      "service_name": "Border Control System 49",
+      "owner": "C. Martin",
+      "status": "on_track",
+      "priority": "low",
+      "due_date": "2026-12-02",
+      "risk_level": "high",
+      "progress": 95
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-18482",
+      "service_name": "Zoll Digital Services 33",
+      "owner": "V. Rousseau",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-02",
+      "risk_level": "high",
+      "progress": 6
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-21026",
+      "service_name": "ELSTER Tax Portal 27",
+      "owner": "L. Smith",
+      "status": "delayed",
+      "priority": "low",
+      "due_date": "2026-12-02",
+      "risk_level": "high",
+      "progress": 45
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17792",
+      "service_name": "Pole Emploi Portal 43",
+      "owner": "E. Johnson",
+      "status": "at_risk",
+      "priority": "high",
+      "due_date": "2026-12-02",
+      "risk_level": "high",
+      "progress": 50
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-12476",
+      "service_name": "GOV.UK Pay 27",
+      "owner": "J. Schmidt",
+      "status": "delayed",
+      "priority": "high",
+      "due_date": "2026-12-02",
+      "risk_level": "high",
+      "progress": 68
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-14570",
+      "service_name": "Cadastre Numérique 21",
+      "owner": "S. Dubois",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-02",
+      "risk_level": "high",
+      "progress": 66
     }
   ]
 }
