@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03",
-  "count": 3335,
+  "generated_at": "2026-12-04",
+  "count": 3346,
   "projects": [
     {
       "country": "UK",
@@ -15852,6 +15852,50 @@
       "due_date": "2026-12-02",
       "risk_level": "critical",
       "progress": 77
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-18075",
+      "service_name": "Rentenversicherung Portal 26",
+      "owner": "H. Clarke",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-03",
+      "risk_level": "critical",
+      "progress": 2
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-14398",
+      "service_name": "MonCompteFormation 49",
+      "owner": "K. Fischer",
+      "status": "at_risk",
+      "priority": "high",
+      "due_date": "2026-12-03",
+      "risk_level": "critical",
+      "progress": 30
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-15436",
+      "service_name": "FranceConnect 37",
+      "owner": "T. Becker",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-03",
+      "risk_level": "critical",
+      "progress": 48
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13492",
+      "service_name": "HMRC Tax Digital 43",
+      "owner": "S. Dubois",
+      "status": "at_risk",
+      "priority": "high",
+      "due_date": "2026-12-03",
+      "risk_level": "critical",
+      "progress": 25
     },
     {
       "country": "UK",
@@ -36686,6 +36730,83 @@
       "due_date": "2026-12-02",
       "risk_level": "high",
       "progress": 66
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-14659",
+      "service_name": "FranceConnect 10",
+      "owner": "C. Martin",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-03",
+      "risk_level": "high",
+      "progress": 10
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-20976",
+      "service_name": "ELSTER Tax Portal 27",
+      "owner": "A. Patel",
+      "status": "on_track",
+      "priority": "low",
+      "due_date": "2026-12-03",
+      "risk_level": "high",
+      "progress": 36
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-14645",
+      "service_name": "FranceConnect 46",
+      "owner": "R. Wilson",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-03",
+      "risk_level": "high",
+      "progress": 4
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-12624",
+      "service_name": "Universal Credit Portal 25",
+      "owner": "P. Laurent",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-03",
+      "risk_level": "high",
+      "progress": 16
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11189",
+      "service_name": "Universal Credit Portal 40",
+      "owner": "A. Patel",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-03",
+      "risk_level": "high",
+      "progress": 7
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10737",
+      "service_name": "NHS Digital Records 38",
+      "owner": "V. Rousseau",
+      "status": "delayed",
+      "priority": "medium",
+      "due_date": "2026-12-03",
+      "risk_level": "high",
+      "progress": 9
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-20431",
+      "service_name": "Wohngeld Digital 32",
+      "owner": "C. Martin",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-03",
+      "risk_level": "high",
+      "progress": 47
     }
   ]
 }
