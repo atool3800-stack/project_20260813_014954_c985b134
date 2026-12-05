@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04",
-  "count": 3346,
+  "generated_at": "2026-12-05",
+  "count": 3352,
   "projects": [
     {
       "country": "UK",
@@ -15896,6 +15896,28 @@
       "due_date": "2026-12-03",
       "risk_level": "critical",
       "progress": 25
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-16122",
+      "service_name": "MonCompteFormation 23",
+      "owner": "S. Dubois",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-12-04",
+      "risk_level": "critical",
+      "progress": 33
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-12571",
+      "service_name": "Passport Office 22",
+      "owner": "P. Laurent",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-04",
+      "risk_level": "critical",
+      "progress": 90
     },
     {
       "country": "UK",
@@ -36807,6 +36829,50 @@
       "due_date": "2026-12-03",
       "risk_level": "high",
       "progress": 47
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11994",
+      "service_name": "NHS Digital Records 45",
+      "owner": "A. Patel",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-04",
+      "risk_level": "high",
+      "progress": 0
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19126",
+      "service_name": "BA Portal 27",
+      "owner": "C. Martin",
+      "status": "delayed",
+      "priority": "medium",
+      "due_date": "2026-12-04",
+      "risk_level": "high",
+      "progress": 45
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-21905",
+      "service_name": "Polizei Systeme 6",
+      "owner": "S. Dubois",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-04",
+      "risk_level": "high",
+      "progress": 11
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11166",
+      "service_name": "Police National Database 17",
+      "owner": "R. Wilson",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-04",
+      "risk_level": "high",
+      "progress": 92
     }
   ]
 }
