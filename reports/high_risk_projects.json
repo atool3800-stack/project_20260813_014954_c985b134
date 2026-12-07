@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06",
-  "count": 3362,
+  "generated_at": "2026-12-07",
+  "count": 3373,
   "projects": [
     {
       "country": "UK",
@@ -15940,6 +15940,39 @@
       "due_date": "2026-12-05",
       "risk_level": "critical",
       "progress": 62
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-15686",
+      "service_name": "impots.gouv.fr 37",
+      "owner": "T. Becker",
+      "status": "delayed",
+      "priority": "high",
+      "due_date": "2026-12-06",
+      "risk_level": "critical",
+      "progress": 89
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17083",
+      "service_name": "Ameli Health Portal 34",
+      "owner": "N. Moreau",
+      "status": "on_track",
+      "priority": "low",
+      "due_date": "2026-12-06",
+      "risk_level": "critical",
+      "progress": 33
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-16801",
+      "service_name": "MonCompteFormation 2",
+      "owner": "N. Moreau",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-06",
+      "risk_level": "critical",
+      "progress": 83
     },
     {
       "country": "UK",
@@ -36983,6 +37016,94 @@
       "due_date": "2026-12-05",
       "risk_level": "high",
       "progress": 62
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13889",
+      "service_name": "Local Council Services 40",
+      "owner": "J. Schmidt",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-06",
+      "risk_level": "high",
+      "progress": 32
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17936",
+      "service_name": "ANTS Driving Licence 37",
+      "owner": "V. Rousseau",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-12-06",
+      "risk_level": "high",
+      "progress": 76
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-20777",
+      "service_name": "Polizei Systeme 28",
+      "owner": "N. Moreau",
+      "status": "delayed",
+      "priority": "medium",
+      "due_date": "2026-12-06",
+      "risk_level": "high",
+      "progress": 6
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10729",
+      "service_name": "Local Council Services 30",
+      "owner": "A. Patel",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-06",
+      "risk_level": "high",
+      "progress": 79
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17156",
+      "service_name": "impots.gouv.fr 7",
+      "owner": "H. Clarke",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-06",
+      "risk_level": "high",
+      "progress": 86
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-12742",
+      "service_name": "NHS Digital Records 43",
+      "owner": "S. Dubois",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-12-06",
+      "risk_level": "high",
+      "progress": 44
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-16190",
+      "service_name": "CAF Social Benefits 41",
+      "owner": "H. Clarke",
+      "status": "at_risk",
+      "priority": "low",
+      "due_date": "2026-12-06",
+      "risk_level": "high",
+      "progress": 58
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19010",
+      "service_name": "Zoll Digital Services 11",
+      "owner": "D. Neumann",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-06",
+      "risk_level": "high",
+      "progress": 21
     }
   ]
 }
