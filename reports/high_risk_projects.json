@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07",
-  "count": 3373,
+  "generated_at": "2026-12-08",
+  "count": 3378,
   "projects": [
     {
       "country": "UK",
@@ -15973,6 +15973,28 @@
       "due_date": "2026-12-06",
       "risk_level": "critical",
       "progress": 83
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13216",
+      "service_name": "DVLA Online Services 17",
+      "owner": "M. Weber",
+      "status": "at_risk",
+      "priority": "high",
+      "due_date": "2026-12-07",
+      "risk_level": "critical",
+      "progress": 26
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-18626",
+      "service_name": "AusweisApp2 27",
+      "owner": "J. Schmidt",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-07",
+      "risk_level": "critical",
+      "progress": 80
     },
     {
       "country": "UK",
@@ -37104,6 +37126,39 @@
       "due_date": "2026-12-06",
       "risk_level": "high",
       "progress": 21
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10794",
+      "service_name": "Local Council Services 45",
+      "owner": "A. Patel",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-07",
+      "risk_level": "high",
+      "progress": 11
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11095",
+      "service_name": "GOV.UK Pay 46",
+      "owner": "A. Patel",
+      "status": "on_track",
+      "priority": "low",
+      "due_date": "2026-12-07",
+      "risk_level": "high",
+      "progress": 26
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-12077",
+      "service_name": "HMRC Tax Digital 28",
+      "owner": "K. Fischer",
+      "status": "at_risk",
+      "priority": "low",
+      "due_date": "2026-12-07",
+      "risk_level": "high",
+      "progress": 41
     }
   ]
 }
