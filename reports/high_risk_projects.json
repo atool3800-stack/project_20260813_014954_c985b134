@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09",
-  "count": 3389,
+  "generated_at": "2026-12-10",
+  "count": 3402,
   "projects": [
     {
       "country": "UK",
@@ -16028,6 +16028,39 @@
       "due_date": "2026-12-08",
       "risk_level": "critical",
       "progress": 29
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19741",
+      "service_name": "BundesID 42",
+      "owner": "L. Smith",
+      "status": "at_risk",
+      "priority": "high",
+      "due_date": "2026-12-09",
+      "risk_level": "critical",
+      "progress": 5
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-12001",
+      "service_name": "Universal Credit Portal 2",
+      "owner": "M. Weber",
+      "status": "delayed",
+      "priority": "high",
+      "due_date": "2026-12-09",
+      "risk_level": "critical",
+      "progress": 91
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11647",
+      "service_name": "Passport Office 48",
+      "owner": "A. Patel",
+      "status": "delayed",
+      "priority": "high",
+      "due_date": "2026-12-09",
+      "risk_level": "critical",
+      "progress": 2
     },
     {
       "country": "UK",
@@ -37280,6 +37313,116 @@
       "due_date": "2026-12-08",
       "risk_level": "high",
       "progress": 49
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13270",
+      "service_name": "Local Council Services 21",
+      "owner": "R. Wilson",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-09",
+      "risk_level": "high",
+      "progress": 19
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13135",
+      "service_name": "Housing Benefit System 36",
+      "owner": "R. Wilson",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-09",
+      "risk_level": "high",
+      "progress": 55
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17566",
+      "service_name": "MonCompteFormation 17",
+      "owner": "J. Schmidt",
+      "status": "at_risk",
+      "priority": "low",
+      "due_date": "2026-12-09",
+      "risk_level": "high",
+      "progress": 20
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-14016",
+      "service_name": "Pole Emploi Portal 17",
+      "owner": "C. Martin",
+      "status": "on_track",
+      "priority": "low",
+      "due_date": "2026-12-09",
+      "risk_level": "high",
+      "progress": 71
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17143",
+      "service_name": "FranceConnect 44",
+      "owner": "A. Patel",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-09",
+      "risk_level": "high",
+      "progress": 66
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10889",
+      "service_name": "HMRC Tax Digital 40",
+      "owner": "S. Dubois",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-09",
+      "risk_level": "high",
+      "progress": 2
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11933",
+      "service_name": "Universal Credit Portal 34",
+      "owner": "V. Rousseau",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-09",
+      "risk_level": "high",
+      "progress": 81
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11516",
+      "service_name": "Local Council Services 17",
+      "owner": "E. Johnson",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-09",
+      "risk_level": "high",
+      "progress": 79
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19348",
+      "service_name": "ELSTER Tax Portal 49",
+      "owner": "E. Johnson",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-09",
+      "risk_level": "high",
+      "progress": 27
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19918",
+      "service_name": "Zoll Digital Services 19",
+      "owner": "D. Neumann",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-09",
+      "risk_level": "high",
+      "progress": 15
     }
   ]
 }
