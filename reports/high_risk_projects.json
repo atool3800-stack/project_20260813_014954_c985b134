@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10",
-  "count": 3402,
+  "generated_at": "2026-12-11",
+  "count": 3408,
   "projects": [
     {
       "country": "UK",
@@ -37423,6 +37423,72 @@
       "due_date": "2026-12-09",
       "risk_level": "high",
       "progress": 15
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-18143",
+      "service_name": "AusweisApp2 44",
+      "owner": "V. Rousseau",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-10",
+      "risk_level": "high",
+      "progress": 43
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17326",
+      "service_name": "MonCompteFormation 27",
+      "owner": "S. Dubois",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-10",
+      "risk_level": "high",
+      "progress": 10
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13934",
+      "service_name": "DVLA Online Services 35",
+      "owner": "K. Fischer",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-10",
+      "risk_level": "high",
+      "progress": 5
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-17997",
+      "service_name": "Digital Health Record 48",
+      "owner": "S. Dubois",
+      "status": "on_track",
+      "priority": "low",
+      "due_date": "2026-12-10",
+      "risk_level": "high",
+      "progress": 22
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-16223",
+      "service_name": "FranceConnect 24",
+      "owner": "A. Patel",
+      "status": "delayed",
+      "priority": "high",
+      "due_date": "2026-12-10",
+      "risk_level": "high",
+      "progress": 74
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-20763",
+      "service_name": "Polizei Systeme 14",
+      "owner": "H. Clarke",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-10",
+      "risk_level": "high",
+      "progress": 48
     }
   ]
 }
