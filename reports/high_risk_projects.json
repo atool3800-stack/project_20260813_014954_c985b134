@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12",
-  "count": 3418,
+  "generated_at": "2026-12-13",
+  "count": 3422,
   "projects": [
     {
       "country": "UK",
@@ -16083,6 +16083,17 @@
       "due_date": "2026-12-11",
       "risk_level": "critical",
       "progress": 55
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-21684",
+      "service_name": "Digital Health Record 35",
+      "owner": "T. Becker",
+      "status": "delayed",
+      "priority": "medium",
+      "due_date": "2026-12-12",
+      "risk_level": "critical",
+      "progress": 61
     },
     {
       "country": "UK",
@@ -37599,6 +37610,39 @@
       "due_date": "2026-12-11",
       "risk_level": "high",
       "progress": 41
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-20217",
+      "service_name": "Digital Health Record 18",
+      "owner": "R. Wilson",
+      "status": "at_risk",
+      "priority": "high",
+      "due_date": "2026-12-12",
+      "risk_level": "high",
+      "progress": 0
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-14310",
+      "service_name": "Cadastre Numérique 11",
+      "owner": "S. Dubois",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-12",
+      "risk_level": "high",
+      "progress": 44
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11106",
+      "service_name": "Border Control System 7",
+      "owner": "E. Johnson",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-12",
+      "risk_level": "high",
+      "progress": 20
     }
   ]
 }
