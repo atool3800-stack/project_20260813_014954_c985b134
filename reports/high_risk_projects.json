@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15",
-  "count": 3436,
+  "generated_at": "2026-12-16",
+  "count": 3448,
   "projects": [
     {
       "country": "UK",
@@ -16171,6 +16171,61 @@
       "due_date": "2026-12-14",
       "risk_level": "critical",
       "progress": 63
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10371",
+      "service_name": "GOV.UK Pay 22",
+      "owner": "N. Moreau",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-15",
+      "risk_level": "critical",
+      "progress": 26
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13067",
+      "service_name": "Border Control System 18",
+      "owner": "S. Dubois",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-15",
+      "risk_level": "critical",
+      "progress": 41
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19420",
+      "service_name": "BundesID 21",
+      "owner": "J. Schmidt",
+      "status": "on_track",
+      "priority": "low",
+      "due_date": "2026-12-15",
+      "risk_level": "critical",
+      "progress": 100
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13051",
+      "service_name": "Passport Office 2",
+      "owner": "T. Becker",
+      "status": "delayed",
+      "priority": "low",
+      "due_date": "2026-12-15",
+      "risk_level": "critical",
+      "progress": 1
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-15289",
+      "service_name": "Cadastre Numérique 40",
+      "owner": "D. Neumann",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-15",
+      "risk_level": "critical",
+      "progress": 14
     },
     {
       "country": "UK",
@@ -37797,6 +37852,83 @@
       "due_date": "2026-12-14",
       "risk_level": "high",
       "progress": 11
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10930",
+      "service_name": "Universal Credit Portal 31",
+      "owner": "A. Patel",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-12-15",
+      "risk_level": "high",
+      "progress": 95
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-15853",
+      "service_name": "FranceConnect 4",
+      "owner": "K. Fischer",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-15",
+      "risk_level": "high",
+      "progress": 22
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-20816",
+      "service_name": "Polizei Systeme 17",
+      "owner": "S. Dubois",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-15",
+      "risk_level": "high",
+      "progress": 92
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-20551",
+      "service_name": "Zoll Digital Services 2",
+      "owner": "L. Smith",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-12-15",
+      "risk_level": "high",
+      "progress": 2
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10511",
+      "service_name": "Universal Credit Portal 12",
+      "owner": "V. Rousseau",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-15",
+      "risk_level": "high",
+      "progress": 41
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17191",
+      "service_name": "Cadastre Numérique 42",
+      "owner": "S. Dubois",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-15",
+      "risk_level": "high",
+      "progress": 73
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-16734",
+      "service_name": "ANTS Driving Licence 35",
+      "owner": "H. Clarke",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-15",
+      "risk_level": "high",
+      "progress": 9
     }
   ]
 }
