@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16",
-  "count": 3448,
+  "generated_at": "2026-12-17",
+  "count": 3457,
   "projects": [
     {
       "country": "UK",
@@ -16226,6 +16226,17 @@
       "due_date": "2026-12-15",
       "risk_level": "critical",
       "progress": 14
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-18682",
+      "service_name": "BA Portal 33",
+      "owner": "A. Patel",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-16",
+      "risk_level": "critical",
+      "progress": 87
     },
     {
       "country": "UK",
@@ -37929,6 +37940,94 @@
       "due_date": "2026-12-15",
       "risk_level": "high",
       "progress": 9
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-20292",
+      "service_name": "AusweisApp2 43",
+      "owner": "E. Johnson",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-16",
+      "risk_level": "high",
+      "progress": 20
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11031",
+      "service_name": "Police National Database 32",
+      "owner": "M. Weber",
+      "status": "delayed",
+      "priority": "high",
+      "due_date": "2026-12-16",
+      "risk_level": "high",
+      "progress": 7
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11894",
+      "service_name": "Housing Benefit System 45",
+      "owner": "A. Patel",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-16",
+      "risk_level": "high",
+      "progress": 7
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11066",
+      "service_name": "Police National Database 17",
+      "owner": "J. Schmidt",
+      "status": "at_risk",
+      "priority": "high",
+      "due_date": "2026-12-16",
+      "risk_level": "high",
+      "progress": 19
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-14704",
+      "service_name": "impots.gouv.fr 5",
+      "owner": "V. Rousseau",
+      "status": "on_track",
+      "priority": "low",
+      "due_date": "2026-12-16",
+      "risk_level": "high",
+      "progress": 89
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-14290",
+      "service_name": "Pole Emploi Portal 41",
+      "owner": "R. Wilson",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-12-16",
+      "risk_level": "high",
+      "progress": 10
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19808",
+      "service_name": "Rentenversicherung Portal 9",
+      "owner": "R. Wilson",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-16",
+      "risk_level": "high",
+      "progress": 69
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19833",
+      "service_name": "Wohngeld Digital 34",
+      "owner": "S. Dubois",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-16",
+      "risk_level": "high",
+      "progress": 60
     }
   ]
 }
