@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17",
-  "count": 3457,
+  "generated_at": "2026-12-18",
+  "count": 3469,
   "projects": [
     {
       "country": "UK",
@@ -16237,6 +16237,39 @@
       "due_date": "2026-12-16",
       "risk_level": "critical",
       "progress": 87
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-15228",
+      "service_name": "Ameli Health Portal 29",
+      "owner": "H. Clarke",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-12-17",
+      "risk_level": "critical",
+      "progress": 73
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-15028",
+      "service_name": "ANTS Driving Licence 29",
+      "owner": "K. Fischer",
+      "status": "at_risk",
+      "priority": "low",
+      "due_date": "2026-12-17",
+      "risk_level": "critical",
+      "progress": 63
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-20255",
+      "service_name": "Kfz-Zulassung Online 6",
+      "owner": "T. Becker",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-17",
+      "risk_level": "critical",
+      "progress": 37
     },
     {
       "country": "UK",
@@ -38028,6 +38061,105 @@
       "due_date": "2026-12-16",
       "risk_level": "high",
       "progress": 60
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11653",
+      "service_name": "DVLA Online Services 4",
+      "owner": "H. Clarke",
+      "status": "at_risk",
+      "priority": "low",
+      "due_date": "2026-12-17",
+      "risk_level": "high",
+      "progress": 91
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13523",
+      "service_name": "Passport Office 24",
+      "owner": "H. Clarke",
+      "status": "delayed",
+      "priority": "low",
+      "due_date": "2026-12-17",
+      "risk_level": "high",
+      "progress": 35
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-18303",
+      "service_name": "Digital Health Record 4",
+      "owner": "V. Rousseau",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-17",
+      "risk_level": "high",
+      "progress": 79
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19821",
+      "service_name": "AusweisApp2 22",
+      "owner": "C. Martin",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-17",
+      "risk_level": "high",
+      "progress": 55
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11139",
+      "service_name": "Police National Database 40",
+      "owner": "M. Weber",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-12-17",
+      "risk_level": "high",
+      "progress": 15
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-20242",
+      "service_name": "BundesID 43",
+      "owner": "K. Fischer",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-17",
+      "risk_level": "high",
+      "progress": 91
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-12548",
+      "service_name": "NHS Digital Records 49",
+      "owner": "P. Laurent",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-17",
+      "risk_level": "high",
+      "progress": 31
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-15062",
+      "service_name": "CAF Social Benefits 13",
+      "owner": "M. Weber",
+      "status": "at_risk",
+      "priority": "high",
+      "due_date": "2026-12-17",
+      "risk_level": "high",
+      "progress": 80
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-14132",
+      "service_name": "Cadastre Numérique 33",
+      "owner": "S. Dubois",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-17",
+      "risk_level": "high",
+      "progress": 44
     }
   ]
 }
