@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20",
-  "count": 3491,
+  "generated_at": "2026-12-21",
+  "count": 3494,
   "projects": [
     {
       "country": "UK",
@@ -16325,6 +16325,17 @@
       "due_date": "2026-12-18",
       "risk_level": "critical",
       "progress": 12
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-18610",
+      "service_name": "Rentenversicherung Portal 11",
+      "owner": "A. Patel",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-20",
+      "risk_level": "critical",
+      "progress": 99
     },
     {
       "country": "UK",
@@ -38402,6 +38413,28 @@
       "due_date": "2026-12-19",
       "risk_level": "high",
       "progress": 37
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11817",
+      "service_name": "Local Council Services 18",
+      "owner": "N. Moreau",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-20",
+      "risk_level": "high",
+      "progress": 83
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19660",
+      "service_name": "Kfz-Zulassung Online 11",
+      "owner": "K. Fischer",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-20",
+      "risk_level": "high",
+      "progress": 10
     }
   ]
 }
