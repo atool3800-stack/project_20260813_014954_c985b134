@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22",
-  "count": 3500,
+  "generated_at": "2026-12-23",
+  "count": 3505,
   "projects": [
     {
       "country": "UK",
@@ -16358,6 +16358,17 @@
       "due_date": "2026-12-21",
       "risk_level": "critical",
       "progress": 100
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-15777",
+      "service_name": "Gendarmerie Nationale 28",
+      "owner": "D. Neumann",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-22",
+      "risk_level": "critical",
+      "progress": 31
     },
     {
       "country": "UK",
@@ -38501,6 +38512,50 @@
       "due_date": "2026-12-21",
       "risk_level": "high",
       "progress": 86
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11026",
+      "service_name": "DVLA Online Services 27",
+      "owner": "J. Schmidt",
+      "status": "at_risk",
+      "priority": "high",
+      "due_date": "2026-12-22",
+      "risk_level": "high",
+      "progress": 55
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10918",
+      "service_name": "Local Council Services 19",
+      "owner": "R. Wilson",
+      "status": "delayed",
+      "priority": "medium",
+      "due_date": "2026-12-22",
+      "risk_level": "high",
+      "progress": 29
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10885",
+      "service_name": "Local Council Services 36",
+      "owner": "D. Neumann",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-22",
+      "risk_level": "high",
+      "progress": 41
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13341",
+      "service_name": "DVLA Online Services 42",
+      "owner": "H. Clarke",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-22",
+      "risk_level": "high",
+      "progress": 9
     }
   ]
 }
