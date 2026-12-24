@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23",
-  "count": 3505,
+  "generated_at": "2026-12-24",
+  "count": 3513,
   "projects": [
     {
       "country": "UK",
@@ -16369,6 +16369,39 @@
       "due_date": "2026-12-22",
       "risk_level": "critical",
       "progress": 31
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-15833",
+      "service_name": "CAF Social Benefits 34",
+      "owner": "J. Schmidt",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-23",
+      "risk_level": "critical",
+      "progress": 41
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-18891",
+      "service_name": "ELSTER Tax Portal 42",
+      "owner": "E. Johnson",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-12-23",
+      "risk_level": "critical",
+      "progress": 5
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13423",
+      "service_name": "HMRC Tax Digital 24",
+      "owner": "J. Schmidt",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-23",
+      "risk_level": "critical",
+      "progress": 7
     },
     {
       "country": "UK",
@@ -38556,6 +38589,61 @@
       "due_date": "2026-12-22",
       "risk_level": "high",
       "progress": 9
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-14867",
+      "service_name": "Gendarmerie Nationale 18",
+      "owner": "K. Fischer",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-23",
+      "risk_level": "high",
+      "progress": 57
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-16877",
+      "service_name": "Ameli Health Portal 28",
+      "owner": "V. Rousseau",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-23",
+      "risk_level": "high",
+      "progress": 31
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11704",
+      "service_name": "HMRC Tax Digital 5",
+      "owner": "V. Rousseau",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-23",
+      "risk_level": "high",
+      "progress": 53
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17017",
+      "service_name": "Cadastre Numérique 18",
+      "owner": "H. Clarke",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-23",
+      "risk_level": "high",
+      "progress": 28
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-16029",
+      "service_name": "FranceConnect 30",
+      "owner": "L. Smith",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-23",
+      "risk_level": "high",
+      "progress": 13
     }
   ]
 }
