@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24",
-  "count": 3513,
+  "generated_at": "2026-12-25",
+  "count": 3521,
   "projects": [
     {
       "country": "UK",
@@ -16402,6 +16402,39 @@
       "due_date": "2026-12-23",
       "risk_level": "critical",
       "progress": 7
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-21285",
+      "service_name": "ELSTER Tax Portal 36",
+      "owner": "E. Johnson",
+      "status": "at_risk",
+      "priority": "medium",
+      "due_date": "2026-12-24",
+      "risk_level": "critical",
+      "progress": 83
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13379",
+      "service_name": "Local Council Services 30",
+      "owner": "D. Neumann",
+      "status": "at_risk",
+      "priority": "low",
+      "due_date": "2026-12-24",
+      "risk_level": "critical",
+      "progress": 39
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11723",
+      "service_name": "Local Council Services 24",
+      "owner": "P. Laurent",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-24",
+      "risk_level": "critical",
+      "progress": 17
     },
     {
       "country": "UK",
@@ -38644,6 +38677,61 @@
       "due_date": "2026-12-23",
       "risk_level": "high",
       "progress": 13
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-15820",
+      "service_name": "Pole Emploi Portal 21",
+      "owner": "A. Patel",
+      "status": "delayed",
+      "priority": "low",
+      "due_date": "2026-12-24",
+      "risk_level": "high",
+      "progress": 43
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-14461",
+      "service_name": "Cadastre Numérique 12",
+      "owner": "R. Wilson",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-24",
+      "risk_level": "high",
+      "progress": 15
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17811",
+      "service_name": "Pole Emploi Portal 12",
+      "owner": "C. Martin",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-24",
+      "risk_level": "high",
+      "progress": 42
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-18684",
+      "service_name": "Digital Health Record 35",
+      "owner": "J. Schmidt",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-24",
+      "risk_level": "high",
+      "progress": 32
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-21382",
+      "service_name": "Kfz-Zulassung Online 33",
+      "owner": "R. Wilson",
+      "status": "delayed",
+      "priority": "high",
+      "due_date": "2026-12-24",
+      "risk_level": "high",
+      "progress": 99
     }
   ]
 }
