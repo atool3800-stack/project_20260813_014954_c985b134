@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27",
-  "count": 3539,
+  "generated_at": "2026-12-28",
+  "count": 3547,
   "projects": [
     {
       "country": "UK",
@@ -16523,6 +16523,50 @@
       "due_date": "2026-12-26",
       "risk_level": "critical",
       "progress": 8
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17157",
+      "service_name": "Gendarmerie Nationale 8",
+      "owner": "K. Fischer",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-27",
+      "risk_level": "critical",
+      "progress": 2
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-13207",
+      "service_name": "GOV.UK Pay 8",
+      "owner": "C. Martin",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-27",
+      "risk_level": "critical",
+      "progress": 98
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19947",
+      "service_name": "Polizei Systeme 48",
+      "owner": "C. Martin",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-27",
+      "risk_level": "critical",
+      "progress": 10
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-15302",
+      "service_name": "MonCompteFormation 3",
+      "owner": "R. Wilson",
+      "status": "delayed",
+      "priority": "low",
+      "due_date": "2026-12-27",
+      "risk_level": "critical",
+      "progress": 68
     },
     {
       "country": "UK",
@@ -38930,6 +38974,50 @@
       "due_date": "2026-12-26",
       "risk_level": "high",
       "progress": 100
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17372",
+      "service_name": "ANTS Driving Licence 23",
+      "owner": "D. Neumann",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-27",
+      "risk_level": "high",
+      "progress": 58
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-18030",
+      "service_name": "Kfz-Zulassung Online 31",
+      "owner": "P. Laurent",
+      "status": "delayed",
+      "priority": "high",
+      "due_date": "2026-12-27",
+      "risk_level": "high",
+      "progress": 5
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11152",
+      "service_name": "GOV.UK Pay 3",
+      "owner": "A. Patel",
+      "status": "on_track",
+      "priority": "high",
+      "due_date": "2026-12-27",
+      "risk_level": "high",
+      "progress": 56
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-19488",
+      "service_name": "Zoll Digital Services 39",
+      "owner": "S. Dubois",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-27",
+      "risk_level": "high",
+      "progress": 55
     }
   ]
 }
