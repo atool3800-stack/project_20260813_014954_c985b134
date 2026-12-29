@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28",
-  "count": 3547,
+  "generated_at": "2026-12-29",
+  "count": 3554,
   "projects": [
     {
       "country": "UK",
@@ -16567,6 +16567,28 @@
       "due_date": "2026-12-27",
       "risk_level": "critical",
       "progress": 68
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-10295",
+      "service_name": "Universal Credit Portal 46",
+      "owner": "N. Moreau",
+      "status": "delayed",
+      "priority": "medium",
+      "due_date": "2026-12-28",
+      "risk_level": "critical",
+      "progress": 22
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17908",
+      "service_name": "Pole Emploi Portal 9",
+      "owner": "M. Weber",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-28",
+      "risk_level": "critical",
+      "progress": 70
     },
     {
       "country": "UK",
@@ -39018,6 +39040,61 @@
       "due_date": "2026-12-27",
       "risk_level": "high",
       "progress": 55
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-14131",
+      "service_name": "FranceConnect 32",
+      "owner": "N. Moreau",
+      "status": "at_risk",
+      "priority": "high",
+      "due_date": "2026-12-28",
+      "risk_level": "high",
+      "progress": 79
+    },
+    {
+      "country": "FR",
+      "service_id": "FR-17312",
+      "service_name": "Sante.fr 13",
+      "owner": "L. Smith",
+      "status": "completed",
+      "priority": "high",
+      "due_date": "2026-12-28",
+      "risk_level": "high",
+      "progress": 73
+    },
+    {
+      "country": "DE",
+      "service_id": "DE-20525",
+      "service_name": "BA Portal 26",
+      "owner": "M. Weber",
+      "status": "on_track",
+      "priority": "medium",
+      "due_date": "2026-12-28",
+      "risk_level": "high",
+      "progress": 60
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11978",
+      "service_name": "Housing Benefit System 29",
+      "owner": "J. Schmidt",
+      "status": "delayed",
+      "priority": "low",
+      "due_date": "2026-12-28",
+      "risk_level": "high",
+      "progress": 22
+    },
+    {
+      "country": "UK",
+      "service_id": "UK-11595",
+      "service_name": "Passport Office 46",
+      "owner": "N. Moreau",
+      "status": "completed",
+      "priority": "medium",
+      "due_date": "2026-12-28",
+      "risk_level": "high",
+      "progress": 35
     }
   ]
 }
